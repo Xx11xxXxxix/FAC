@@ -1,0 +1,18 @@
+#include <windows.h>
+#include "resource.h"
+
+IDD_MAIN_DIALOG DIALOGEX 0, 0, 220, 120
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "FAC"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+LTEXT           "进程名:", -1, 10, 10, 40, 8
+LTEXT           "未找到", IDC_STATIC_PROCESS_INFO, 55, 10, 155, 8
+LTEXT           "PID:", -1, 10, 25, 40, 8
+LTEXT           "N/A", IDC_STATIC_PID_INFO, 55, 25, 155, 8
+LTEXT           "连点按键:", -1, 10, 45, 40, 8
+EDITTEXT        IDC_EDIT_ACTION_KEY, 55, 43, 60, 14, ES_AUTOHSCROLL
+LTEXT           "(鼠标左键MouseLeft, F区写F1, 右方向写Right)", -1, 120, 45, 120, 8
+PUSHBUTTON      "刷新", IDC_BTN_REFRESH, 10, 80, 50, 20
+PUSHBUTTON      "开始连点", IDC_BTN_TOGGLE_CLICK, 140, 80, 70, 20
+END
